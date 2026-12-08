@@ -1,0 +1,2 @@
+# aigc_scan.py uses the standard library; optional external binary: ffprobe
+gmssl==3.2.2

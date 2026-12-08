@@ -1,0 +1,27 @@
+﻿platform,date_utc_day,post_visibility,ai_declared,source_sample,uploaded_file,served_variant,served_format,served_bytes,aigc_meta_after,ContentProducer_after,ContentPropagator_after,PropagateID_len_after,ReservedCode1_after,ReservedCode2_after,platform_ai_prompt_shown,notes
+微博(网页版),2026-12-07,仅自己可见,否(未用“内容声明”),ZP-IMG-01,智谱 JPEG,large/mw2000/oslarge,JPEG,91985,yes,provider-H(保留),provider-J(改写为微博主体),36,保留(8字符),新写(10字符),发布后2分钟无提示,
+微博(网页版),2026-12-07,仅自己可见,否,WX-IMG-01b,文心 JPEG,large,JPEG,86933,yes,provider-G(保留),provider-J,36,空,新写(10),同上,
+微博(网页版),2026-12-07,仅自己可见,否,YB-IMG-01,元宝 PNG(eXIf),large,JPEG(PNG转JPEG),2199568,yes,provider-F(保留),provider-J,36,保留(TC260PG sm2签名JSON 741),新写(10；原签名被覆盖),同上,
+微博(网页版),2026-12-07,仅自己可见,否,KL-IMG-01,可灵 PNG(文本块),large,JPEG(PNG转JPEG),4359710,yes,provider-D(保留),provider-J,36,空,新写(10),同上,
+微博(网页版),2026-12-07,仅自己可见,否,QW-IMG-01,千问 PNG(tEXt“AIGC”),large,JPEG(PNG转JPEG),818700,NO,—,—,—,—,—,同上,
+微博(网页版),2026-12-07,仅自己可见,否,JM-IMG-01,即梦 PNG(XMP TC260),large,JPEG(PNG转JPEG),1588233,yes,provider-A(保留),provider-J,36,空,新写(10),同上,
+小红书(网页创作平台),2026-12-07,公开约10分钟后改为仅自己可见,否,JM-IMG-01,即梦 PNG(XMP),网页笔记详情页展示图,WEBP 1620x1080,59288,yes,provider-A(保留),provider-B(原样保留，未写平台),52,空,空,是：笔记左上角“可能含AI生成内容”(笔记级),
+小红书(网页创作平台),2026-12-07,同上,否,ZP-IMG-01,智谱 JPEG(EXIF),同上,WEBP 864x1152,46502,yes,保留,保留(未写平台),35,保留,保留,同上,
+小红书(网页创作平台),2026-12-07,同上,否,WX-IMG-01b,文心 JPEG(EXIF),同上,WEBP 864x1152,45758,yes,保留,保留(未写平台),19,空,空,同上,
+小红书(网页创作平台),2026-12-07,同上,否,YB-IMG-01,元宝 PNG(eXIf),同上,WEBP 1634x1080,139558,yes,保留,保留(未写平台),37,保留(TC260PG签名),保留,同上,
+小红书(网页创作平台),2026-12-07,同上,否,KL-IMG-01,可灵 PNG(文本块),同上,WEBP 1080x1433,182126,NO,—,—,—,—,—,同上(笔记级提示仍有),
+小红书(网页创作平台),2026-12-07,同上,否,QW-IMG-01,千问 PNG(tEXt),同上,WEBP 768x1024,115616,NO,—,—,—,—,—,同上,
+抖音(网页版图文),2026-12-07,先公开约3分钟后改为仅自己可见(0播放),否(自主声明留空),JM/QW/KL/YB/WX/ZP 6张,6张原图(PNG/JPEG),作品页大图 ~q75,WEBP(仅VP8块，无EXIF/XMP块),45410-262060,no(6/6),-,-,-,-,-,是：发布后1分钟内作品页显示“作品含 AI 生成内容”(平台自动添加),All six served WebP files lacked Annex E metadata.
+B站(动态图文),2026-12-07,仅自己可见,否(创作声明留空),ZP-IMG-01,智谱 JPEG,原图链接(无变体参数),JPEG(原文件未转码),93300,yes,provider-H(保留),provider-K(改写，疑为B站主体待核),49,8字符,8字符,发布后无AI提示,WebP feed derivative: no metadata observed.
+B站(动态图文),2026-12-07,仅自己可见,否,WX-IMG-01b,文心 JPEG,原图链接,JPEG(原文件),85721,yes,provider-G(保留),provider-K(改写),49,空,空,无,WebP feed derivative: no metadata observed.
+B站(动态图文),2026-12-07,仅自己可见,否,YB-IMG-01,元宝 PNG,原图链接,PNG(原文件),2930328,yes,provider-F(保留),provider-K(改写),49,签名JSON,签名JSON,无,Signature validity untested.
+B站(动态图文),2026-12-07,仅自己可见,否,QW-IMG-01,千问 PNG,原图链接,PNG(原文件),1192018,yes,provider-C(保留),provider-K(改写),49,44字符,44字符,无,
+B站(动态图文),2026-12-07,仅自己可见,否,JM-IMG-01,即梦 PNG,原图链接,PNG(原文件),2290189,yes,provider-A(保留),provider-B(未改写),52(原值),空,空,无,
+B站(动态图文),2026-12-07,-,-,KL-IMG-01,可灵 PNG,上传失败(重试2次超时),-,-,-,-,-,-,-,-,-,Upload failed after two retries.
+视频号(助手网页版图文),2026-12-07,发表约30秒后改为仅自己可见(0浏览),否(视频标注选“无需标注”；选项中有“含AI生成内容”),6张(含可灵),6张原图,助手网页仅有封面缩略图,JPEG,41751,no(封面),-,-,-,-,-,待查(网页端看不到成品页),Full-size image unavailable on web.
+复查(约4-8小时后),2026-12-07,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Follow-up section.
+微博(复查),2026-12-07,仅自己可见,否,6张,-,-,-,-,-,-,-,-,-,-,是：逐图标签“该内容使用AI技术辅助创作”(接口字段 ai_tag_info；大图查看时左上显示)；5/6 有标签，唯一没有的是 768x1024 的千问图——正好是元数据丢失的那张,Initial check concerned the feed thumbnail.
+抖音(复查),2026-12-07,-,-,6张,-,-,-,-,-,-,-,-,-,-,Briefly public post: notice persisted. Always-private post: no notice at four hours; served files lacked metadata.,Notice trigger undetermined.
+B站(复查),2026-12-07,仅自己可见,否,5张,-,-,-,-,-,-,-,-,-,-,约4.5小时后仍无任何AI提示(接口与页面均无),
+小红书(复查),2026-12-07,-,-,-,-,-,-,-,-,-,-,-,-,-,-,No second check before deletion.
+删除记录,2026-12-07,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Test posts deleted.

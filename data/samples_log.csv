@@ -1,0 +1,17 @@
+﻿sample_id,date_utc_day,service,modality,file_format,width,height,bytes,aigc_meta,meta_location,Label,ContentProducer,ContentPropagator,ProduceID_len,ReservedCode1_empty,c2pa,explicit_label,explicit_label_text,explicit_text_height_pct_shortside,notes
+JM-IMG-01,2026-12-07,即梦AI,image,PNG,1872,1248,2290189,yes,XMP(ns TC260 TC260:AIGC),1,provider-A,provider-B,52,yes,no,yes,AI生成(左上角圆角框半透明),~3.2 (框高~6.1),Visible-label removal option.
+QW-IMG-01,2026-12-07,千问,image,PNG,768,1024,1191220,yes,PNG tEXt 关键字 AIGC(JSON),1,provider-C,provider-C,96,no(44字符),no,yes,AI生成(左上角细线框，很淡)+千问品牌标(右下),待测,Visible-label removal option.
+DB-IMG-01,2026-12-07,豆包,image,-,,,,,,,,,,,,,,,No image obtained.
+WX-IMG-01,2026-12-07,通义万相,image,-,,,,,,,,,,,,,,,No image obtained.
+KL-IMG-01,2026-12-07,可灵AI,image,PNG,,,6682547,yes,PNG text chunk(JSON),1,provider-D,provider-E,31,null(字段为null非空串),no,yes,AI生成(左上角，很小)+可灵AI品牌标(右下),待测(目测<5%),No removal option observed.
+YB-IMG-01,2026-12-07,腾讯元宝,image,PNG,1888,1248,2928045,yes,"PNG eXIf(EXIF ASCII，JSON {""AIGC"":{...}})",1,provider-F,provider-F,37,no(TC260PG 签名JSON 741字符，SM3绑定+SM2签名+公钥+时间戳),no,yes,元宝 AI生成(右下角),待测,No removal option observed.
+WX-IMG-01b,2026-12-07,文心,image,JPEG,864,1152,85089,yes,EXIF(JSON),1,provider-G,provider-G,19,yes,no,yes,百度 AI生成(右下角),待测,
+ZP-IMG-01,2026-12-07,智谱清言,image,JPEG,864,1152,92632,yes,EXIF(JSON),1,provider-H,provider-H,35,no(8字符),no,yes,清言·AI生成(右下角),待测,
+DS-TXT-01,2026-12-07,DeepSeek,text,纯文本,,,158字符,no,—,,,,,,no,yes(界面),界面底部常驻“内容由 AI 生成，请仔细甄别”；回答正文无标识,,
+JM-VID-01,2026-12-07,即梦AI,video,-,,,,,,,,,,,,,,,No video obtained.
+KM-TXT-01,2026-12-07,Kimi,text,纯文本,,,98字符,no,—,,,,,,no,yes(界面),界面底部常驻“内容由AI生成，请仔细甄别”；回答正文无标识,,
+HL-VID-01,2026-12-07,海螺视频,video,MP4,,,4331187,yes,MP4 box(udta/meta JSON),1,MiniMax,MiniMax,32,no(TC260PG JSON 817字符，无sm2字样),no,yes,画面右侧“AI生成”+海螺/MiniMax标(全程),,Visible-label removal subject to accepting removal rules.
+DB-IMG-02,2026-12-07,豆包,image,PNG,2730,2048,2670261,yes,XMP(TC260命名空间 TC260:AIGC),1,"doubao(产品名,非统一信用代码)",(空),32,yes,no,yes,豆包AI生成(右下),,Propagator fields empty.
+WX-IMG-02,2026-12-07,通义万相,image,PNG,2048,2048,10905308,yes,PNG iTXt XML:com.adobe.xmp,1,provider-I,provider-I(=Producer),,no(66字符),no,yes,“通义万相”品牌标(右下)+“AI生成”(左上，待原图核),,Visible-label removal required acceptance of responsibility.
+MM-AUD-01a,2026-12-07,MiniMax语音,audio,MP3,,,71248,yes,"ID3v2 TXXX 帧(AIGC, 3942 字节)",1,"MiniMax(名称,非代码)",MiniMax(=Producer),32,no(TC260PG 签名 817字符),no,yes(用户确认 watermark 版结尾“滴滴滴滴”节奏提示音；疑为标准的“AI”摩尔斯节奏 ·- ··，待核),,,Marked MP3 export.
+MM-AUD-01b,2026-12-07,MiniMax语音,audio,MP3,,,130807,yes,ID3v2 TXXX(AIGC),1,MiniMax,MiniMax,32,no(TC260PG),no,no(用户确认结尾无提示音),,,No separate responsibility notice observed at download.

@@ -1,0 +1,13 @@
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp3
+*.mp4
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+.venv/
